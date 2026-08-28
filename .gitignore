@@ -1,0 +1,15 @@
+# Never commit the proprietary source workbook or unsanitized real exports
+*.xlsx
+*.xls
+
+# Default script output names (real, unsanitized data — regenerate locally)
+/woocommerce_import.csv
+/woocommerce_import_report.txt
+/shopify_import.csv
+
+# Only the sanitized examples under data/ are tracked
+
+# Python / macOS cruft
+__pycache__/
+*.pyc
+.DS_Store

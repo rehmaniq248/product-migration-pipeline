@@ -1,0 +1,92 @@
+Type,SKU,Name,Published,Is featured?,Visibility in catalog,Short description,Description,In stock?,Regular price,Categories,Attribute 1 name,Attribute 1 value(s),Attribute 1 visible,Attribute 1 global,Attribute 2 name,Attribute 2 value(s),Attribute 2 visible,Attribute 2 global,Meta: _chase_size_runs,Parent
+variable,LBT01,Women's Thermal Tops #LBT01,1,0,visible,"Case: 96 units, one color in assorted sizes. One size.",,1,,Women,Color,"Black, White, Navy, Charcoal, Brown, Olive, Beige, Red",1,1,Size,One Size,1,1,One Size | 96 | 96 |  | ,
+variation,LBT01-black,,1,,,,,1,9.99,,Color,Black,1,1,,,,,,LBT01
+variation,LBT01-white,,1,,,,,1,9.99,,Color,White,1,1,,,,,,LBT01
+variation,LBT01-navy,,1,,,,,1,9.99,,Color,Navy,1,1,,,,,,LBT01
+variation,LBT01-charcoal,,1,,,,,1,9.99,,Color,Charcoal,1,1,,,,,,LBT01
+variation,LBT01-brown,,1,,,,,1,9.99,,Color,Brown,1,1,,,,,,LBT01
+variation,LBT01-olive,,1,,,,,1,9.99,,Color,Olive,1,1,,,,,,LBT01
+variation,LBT01-beige,,1,,,,,1,9.99,,Color,Beige,1,1,,,,,,LBT01
+variation,LBT01-red,,1,,,,,1,9.99,,Color,Red,1,1,,,,,,LBT01
+variable,LEG01,Women's Leggings #LEG01,1,0,visible,"Case: 96 units, one color in assorted sizes. One size.",,1,,Women,Color,Black,1,1,Size,One Size,1,1,One Size | 96 | 96 |  | ,
+variation,LEG01-black,,1,,,,,1,9.99,,Color,Black,1,1,,,,,,LEG01
+variable,LC6-30,Women's Knit Jacket #LC6-30,1,0,visible,"Case: 12 units, one color in assorted sizes. Available in Sizes: S/M-L/XL (Ratio 6-6).",,1,,Women,Color,"Red, Beige, Pink, Mustard, Dark Plum, Dark Brown, Camel, Black",1,1,Size,S/M-L/XL,1,1,S/M-L/XL | 6-6 | 12 |  | ,
+variation,LC6-30-red,,1,,,,,1,9.99,,Color,Red,1,1,,,,,,LC6-30
+variation,LC6-30-beige,,1,,,,,1,9.99,,Color,Beige,1,1,,,,,,LC6-30
+variation,LC6-30-pink,,1,,,,,1,9.99,,Color,Pink,1,1,,,,,,LC6-30
+variation,LC6-30-mustard,,1,,,,,1,9.99,,Color,Mustard,1,1,,,,,,LC6-30
+variation,LC6-30-dark-plum,,1,,,,,1,9.99,,Color,Dark Plum,1,1,,,,,,LC6-30
+variation,LC6-30-dark-brown,,1,,,,,1,9.99,,Color,Dark Brown,1,1,,,,,,LC6-30
+variation,LC6-30-camel,,1,,,,,1,9.99,,Color,Camel,1,1,,,,,,LC6-30
+variation,LC6-30-black,,1,,,,,1,9.99,,Color,Black,1,1,,,,,,LC6-30
+variable,LC6-31,Women's Striped Sweater Jacket #LC6-31,1,0,visible,"Case: 12 units, one color in assorted sizes. Available in Sizes: S/M-L/XL (Ratio 6-6).",,1,,Women,Color,"Black/Beige, Dk Brown/Ivory, Beige/Black",1,1,Size,S/M-L/XL,1,1,S/M-L/XL | 6-6 | 12 |  | ,
+variation,LC6-31-black-beige,,1,,,,,1,9.99,,Color,Black/Beige,1,1,,,,,,LC6-31
+variation,LC6-31-dk-brown-ivory,,1,,,,,1,9.99,,Color,Dk Brown/Ivory,1,1,,,,,,LC6-31
+variation,LC6-31-beige-black,,1,,,,,1,9.99,,Color,Beige/Black,1,1,,,,,,LC6-31
+variable,LP6-012,Women's Lounge Pant #LP6-012,1,0,visible,"Case: 24 units, one color in assorted sizes. Available in Sizes: S-M-L-XL (Ratio 4-8-8-4).",,1,,Women,Color,"Black, Brown, Burgundy, Heather Charcoal, Plum",1,1,Size,S-M-L-XL,1,1,S-M-L-XL | 4-8-8-4 | 24 |  | ,
+variation,LP6-012-black,,1,,,,,1,,,Color,Black,1,1,,,,,,LP6-012
+variation,LP6-012-brown,,1,,,,,1,,,Color,Brown,1,1,,,,,,LP6-012
+variation,LP6-012-burgundy,,1,,,,,1,,,Color,Burgundy,1,1,,,,,,LP6-012
+variation,LP6-012-heather-charcoal,,1,,,,,1,,,Color,Heather Charcoal,1,1,,,,,,LP6-012
+variation,LP6-012-plum,,1,,,,,1,,,Color,Plum,1,1,,,,,,LP6-012
+variable,LP6-014,Women's Fleece Sweatpants #LP6-014,1,0,visible,"Case: 24 units, one color in assorted sizes. Available in Sizes: S-M-L-XL (Ratio 4-8-8-4).",,1,,Women,Color,"Black, Brown, Charcoal, Beige",1,1,Size,S-M-L-XL,1,1,S-M-L-XL | 4-8-8-4 | 24 |  | ,
+variation,LP6-014-black,,1,,,,,1,,,Color,Black,1,1,,,,,,LP6-014
+variation,LP6-014-brown,,1,,,,,1,,,Color,Brown,1,1,,,,,,LP6-014
+variation,LP6-014-charcoal,,1,,,,,1,,,Color,Charcoal,1,1,,,,,,LP6-014
+variation,LP6-014-beige,,1,,,,,1,,,Color,Beige,1,1,,,,,,LP6-014
+variable,LP6-015,Women's Princess Detail Lounge Pant #LP6-015,1,0,visible,"Case: 24 units, one color in assorted sizes. Available in Sizes: S-M-L-XL (Ratio 4-8-8-4).",,1,,Women,Color,"Black, Beige, Taupe, Navy",1,1,Size,S-M-L-XL,1,1,S-M-L-XL | 4-8-8-4 | 24 |  | ,
+variation,LP6-015-black,,1,,,,,1,,,Color,Black,1,1,,,,,,LP6-015
+variation,LP6-015-beige,,1,,,,,1,,,Color,Beige,1,1,,,,,,LP6-015
+variation,LP6-015-taupe,,1,,,,,1,,,Color,Taupe,1,1,,,,,,LP6-015
+variation,LP6-015-navy,,1,,,,,1,,,Color,Navy,1,1,,,,,,LP6-015
+variable,LS5-11,Women's 3PC Loungewear Set #LS5-11,1,0,visible,"Case: 12 units, one color in assorted sizes. Available in Sizes: S/M- L/XL (Ratio 6-6).",,1,,Women,Color,"Black, Charcoal, Burgundy, Brown, Olive",1,1,Size,S/M- L/XL,1,1,S/M- L/XL | 6-6 | 12 |  | ,
+variation,LS5-11-black,,1,,,,,1,9.99,,Color,Black,1,1,,,,,,LS5-11
+variation,LS5-11-charcoal,,1,,,,,1,9.99,,Color,Charcoal,1,1,,,,,,LS5-11
+variation,LS5-11-burgundy,,1,,,,,1,9.99,,Color,Burgundy,1,1,,,,,,LS5-11
+variation,LS5-11-brown,,1,,,,,1,9.99,,Color,Brown,1,1,,,,,,LS5-11
+variation,LS5-11-olive,,1,,,,,1,9.99,,Color,Olive,1,1,,,,,,LS5-11
+variable,LS6-18,Women's Crewneck Sweater With Motif #LS6-18,1,0,visible,"Case: 96 units, one color in assorted sizes. Available in Sizes: S/M - L/XL (Ratio 6-6).",,1,,Women,Color,"Black Cherry, Hgrey Cherry, Mauve Cherry, Brown Cherry, Black Heart, Brown Heart, Mauve Heart, Burgundy Heart, Black Spark, Burgundy Spark, Taupe Spark, Beige Spark, Black Bow2, Red Bow2, Mauve Bow2, Taupe Bow 2, Black Bow, Red Bow, Mauve Bow, Brown Bow, Beige Bow, Black Bear, Hgrey Bear, Burgundy Bear, Green Bear, Black Xmas, Beige Xmas, Red Xmas, Brown Xmas, Black Merry, Red Merry, Beige Merry, Green Merry",1,1,Size,S/M - L/XL,1,1,S/M - L/XL | 6-6 | 96 |  | ,
+variation,LS6-18-black-cherry,,1,,,,,1,9.99,,Color,Black Cherry,1,1,,,,,,LS6-18
+variation,LS6-18-hgrey-cherry,,1,,,,,1,9.99,,Color,Hgrey Cherry,1,1,,,,,,LS6-18
+variation,LS6-18-mauve-cherry,,1,,,,,1,9.99,,Color,Mauve Cherry,1,1,,,,,,LS6-18
+variation,LS6-18-brown-cherry,,1,,,,,1,9.99,,Color,Brown Cherry,1,1,,,,,,LS6-18
+variation,LS6-18-black-heart,,1,,,,,1,9.99,,Color,Black Heart,1,1,,,,,,LS6-18
+variation,LS6-18-brown-heart,,1,,,,,1,9.99,,Color,Brown Heart,1,1,,,,,,LS6-18
+variation,LS6-18-mauve-heart,,1,,,,,1,9.99,,Color,Mauve Heart,1,1,,,,,,LS6-18
+variation,LS6-18-burgundy-heart,,1,,,,,1,9.99,,Color,Burgundy Heart,1,1,,,,,,LS6-18
+variation,LS6-18-black-spark,,1,,,,,1,9.99,,Color,Black Spark,1,1,,,,,,LS6-18
+variation,LS6-18-burgundy-spark,,1,,,,,1,9.99,,Color,Burgundy Spark,1,1,,,,,,LS6-18
+variation,LS6-18-taupe-spark,,1,,,,,1,9.99,,Color,Taupe Spark,1,1,,,,,,LS6-18
+variation,LS6-18-beige-spark,,1,,,,,1,9.99,,Color,Beige Spark,1,1,,,,,,LS6-18
+variation,LS6-18-black-bow2,,1,,,,,1,9.99,,Color,Black Bow2,1,1,,,,,,LS6-18
+variation,LS6-18-red-bow2,,1,,,,,1,9.99,,Color,Red Bow2,1,1,,,,,,LS6-18
+variation,LS6-18-mauve-bow2,,1,,,,,1,9.99,,Color,Mauve Bow2,1,1,,,,,,LS6-18
+variation,LS6-18-taupe-bow-2,,1,,,,,1,9.99,,Color,Taupe Bow 2,1,1,,,,,,LS6-18
+variation,LS6-18-black-bow,,1,,,,,1,9.99,,Color,Black Bow,1,1,,,,,,LS6-18
+variation,LS6-18-red-bow,,1,,,,,1,9.99,,Color,Red Bow,1,1,,,,,,LS6-18
+variation,LS6-18-mauve-bow,,1,,,,,1,9.99,,Color,Mauve Bow,1,1,,,,,,LS6-18
+variation,LS6-18-brown-bow,,1,,,,,1,9.99,,Color,Brown Bow,1,1,,,,,,LS6-18
+variation,LS6-18-beige-bow,,1,,,,,1,9.99,,Color,Beige Bow,1,1,,,,,,LS6-18
+variation,LS6-18-black-bear,,1,,,,,1,9.99,,Color,Black Bear,1,1,,,,,,LS6-18
+variation,LS6-18-hgrey-bear,,1,,,,,1,9.99,,Color,Hgrey Bear,1,1,,,,,,LS6-18
+variation,LS6-18-burgundy-bear,,1,,,,,1,9.99,,Color,Burgundy Bear,1,1,,,,,,LS6-18
+variation,LS6-18-green-bear,,1,,,,,1,9.99,,Color,Green Bear,1,1,,,,,,LS6-18
+variation,LS6-18-black-xmas,,1,,,,,1,9.99,,Color,Black Xmas,1,1,,,,,,LS6-18
+variation,LS6-18-beige-xmas,,1,,,,,1,9.99,,Color,Beige Xmas,1,1,,,,,,LS6-18
+variation,LS6-18-red-xmas,,1,,,,,1,9.99,,Color,Red Xmas,1,1,,,,,,LS6-18
+variation,LS6-18-brown-xmas,,1,,,,,1,9.99,,Color,Brown Xmas,1,1,,,,,,LS6-18
+variation,LS6-18-black-merry,,1,,,,,1,9.99,,Color,Black Merry,1,1,,,,,,LS6-18
+variation,LS6-18-red-merry,,1,,,,,1,9.99,,Color,Red Merry,1,1,,,,,,LS6-18
+variation,LS6-18-beige-merry,,1,,,,,1,9.99,,Color,Beige Merry,1,1,,,,,,LS6-18
+variation,LS6-18-green-merry,,1,,,,,1,9.99,,Color,Green Merry,1,1,,,,,,LS6-18
+variable,LS6-20,Women's Plain Sweater Crewneck #LS6-20,1,0,visible,"Case: 96 units, one color in assorted sizes. Available in Sizes: S/M - L/XL (Ratio 48-48).",,1,,Women,Color,"Black, Beige 269, Burgundy 113, Heather Grey 239, Blue 9457, Forest Green 9383, Mauve 9331, Brown 10402, Taupe 707, Red [same As Ly]",1,1,Size,S/M - L/XL,1,1,S/M - L/XL | 48-48 | 96 |  | ,
+variation,LS6-20-black,,1,,,,,1,9.99,,Color,Black,1,1,,,,,,LS6-20
+variation,LS6-20-beige-269,,1,,,,,1,9.99,,Color,Beige 269,1,1,,,,,,LS6-20
+variation,LS6-20-burgundy-113,,1,,,,,1,9.99,,Color,Burgundy 113,1,1,,,,,,LS6-20
+variation,LS6-20-heather-grey-239,,1,,,,,1,9.99,,Color,Heather Grey 239,1,1,,,,,,LS6-20
+variation,LS6-20-blue-9457,,1,,,,,1,9.99,,Color,Blue 9457,1,1,,,,,,LS6-20
+variation,LS6-20-forest-green-9383,,1,,,,,1,9.99,,Color,Forest Green 9383,1,1,,,,,,LS6-20
+variation,LS6-20-mauve-9331,,1,,,,,1,9.99,,Color,Mauve 9331,1,1,,,,,,LS6-20
+variation,LS6-20-brown-10402,,1,,,,,1,9.99,,Color,Brown 10402,1,1,,,,,,LS6-20
+variation,LS6-20-taupe-707,,1,,,,,1,9.99,,Color,Taupe 707,1,1,,,,,,LS6-20
+variation,LS6-20-red-same-as-ly,,1,,,,,1,9.99,,Color,Red [same As Ly],1,1,,,,,,LS6-20

@@ -1,0 +1,4 @@
+# xlsx_to_woocommerce.py reads .xlsx workbooks
+openpyxl
+
+# woocommerce_to_shopify.py uses only the Python standard library (csv, re, argparse)
